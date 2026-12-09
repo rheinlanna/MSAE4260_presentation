@@ -1,0 +1,5 @@
+# Licensed VASP pseudopotentials and large restart files are local-only.
+**/POTCAR
+**/WAVECAR
+**/CHGCAR
+.DS_Store

@@ -1,0 +1,32 @@
+SYSTEM = bcc Li metal nonmagnetic PBE reference
+GGA = PE
+ENCUT = 650
+PREC = Accurate
+LREAL = .FALSE.
+LASPH = .TRUE.
+ADDGRID = .TRUE.
+ISTART = 0
+ICHARG = 2
+ISPIN = 1
+ALGO = Normal
+EDIFF = 1E-7
+NELM = 160
+NELMIN = 4
+ISMEAR = 1
+SIGMA = 0.10
+ISYM = 2
+SYMPREC = 1E-4
+IBRION = 2
+POTIM = 0.5
+ISIF = 7
+NSW = 100
+EDIFFG = 1E-5
+PSTRESS = 0
+LWAVE = .FALSE.
+LCHARG = .FALSE.
+# ISIF=7 varies volume only, preserving ideal bcc shape and fractional sites.
+# Positive EDIFFG is an energy stopping criterion; check final pressure separately.
+# Final static energy needs a dense-k/smearing convergence check.
+# NCORE/KPAR intentionally unset until execution hardware is selected.
+KPAR = 4
+NCORE = 1
